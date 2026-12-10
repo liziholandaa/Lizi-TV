@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lizi TV Remote</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="remote-container">
+
+        <header>
+            <div class="logo">lizi<span>TV</span></div>
+            <div class="status">
+                <span class="status-dot"></span>
+                Controle remoto
+            </div>
+        </header>
+
+        <section class="connection">
+            <small>DISPOSITIVO</small>
+            <h2>Lizi TV</h2>
+            <p>Seu entretenimento, na palma da mão.</p>
+        </section>
+
+        <section class="remote">
+
+            <div class="direction-pad">
+                <button class="direction up" data-action="up">▲</button>
+                <button class="direction left" data-action="left">◀</button>
+                <button class="select" data-action="select">OK</button>
+                <button class="direction right" data-action="right">▶</button>
+                <button class="direction down" data-action="down">▼</button>
+            </div>
+
+            <div class="controls">
+                <button data-action="back">↶ <small>Voltar</small></button>
+                <button data-action="home">⌂ <small>Início</small></button>
+                <button data-action="play">▶ <small>Play</small></button>
+            </div>
+
+            <div class="volume">
+                <button data-action="volume-down">−</button>
+                <span>VOLUME</span>
+                <button data-action="volume-up">+</button>
+            </div>
+
+        </section>
+
+        <section class="shortcuts">
+            <h3>Atalhos</h3>
+
+            <div class="shortcut-list">
+                <a href="https://www.youtube.com/" target="_blank">
+                    <span class="youtube-icon">▶</span>
+                    YouTube
+                </a>
+
+                <a href="https://open.spotify.com/" target="_blank">
+                    <span class="spotify-icon">♫</span>
+                    Spotify
+                </a>
+            </div>
+        </section>
+
+        <footer>
+            LIZI TV REMOTE
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
